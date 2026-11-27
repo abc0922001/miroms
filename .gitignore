@@ -1,7 +1,10 @@
 scripts/config.py
-.DS_Store
-scripts/__pycache__
+scripts/database/config.py
+scripts/__pycache__/
+__pycache__/
 *.pyc
-scripts/logs/launchd.err.log
-scripts/logs/launchd.out.log
+scripts/logs/*
+.DS_Store
+assets/.DS_Store
 *.tmp
+node_modules/
