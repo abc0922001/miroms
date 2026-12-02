@@ -184,23 +184,6 @@
           ]
         },
         {
-          "device": "athens",
-          "codename": "athens",
-          "name": {
-            "zh": "REDMI K100 Pro",
-            "en": "REDMI K100 Pro"
-          },
-          "code": "athens",
-          "region": "cn",
-          "zone": 1,
-          "android": "17.0",
-          "pushDate": "2026-11-04",
-          "isLatest": true,
-          "romVersions": [
-            "OS4.0.6.0.XPICNXM"
-          ]
-        },
-        {
           "device": "songyuan",
           "codename": "songyuan",
           "name": {
@@ -216,23 +199,6 @@
           "romVersions": [
             "OS4.0.8.0.XGNCNXM",
             "OS4.0.7.0.XGNCNXM"
-          ]
-        },
-        {
-          "device": "annibale",
-          "codename": "annibale",
-          "name": {
-            "zh": "REDMI K90",
-            "en": "REDMI K90"
-          },
-          "code": "annibale",
-          "region": "cn",
-          "zone": 1,
-          "android": "17.0",
-          "pushDate": "2026-11-04",
-          "isLatest": true,
-          "romVersions": [
-            "OS4.0.6.0.XPKCNXM"
           ]
         },
         {
@@ -448,6 +414,40 @@
             "OS4.0.31.0.XEOCNXM",
             "OS4.0.30.0.XEOCNXM",
             "OS4.0.29.0.XEOCNXM"
+          ]
+        },
+        {
+          "device": "athens",
+          "codename": "athens",
+          "name": {
+            "zh": "REDMI K100 Pro",
+            "en": "REDMI K100 Pro"
+          },
+          "code": "athens",
+          "region": "cn",
+          "zone": 1,
+          "android": "17.0",
+          "pushDate": "2026-11-04",
+          "isLatest": false,
+          "romVersions": [
+            "OS4.0.6.0.XPICNXM"
+          ]
+        },
+        {
+          "device": "annibale",
+          "codename": "annibale",
+          "name": {
+            "zh": "REDMI K90",
+            "en": "REDMI K90"
+          },
+          "code": "annibale",
+          "region": "cn",
+          "zone": 1,
+          "android": "17.0",
+          "pushDate": "2026-11-04",
+          "isLatest": false,
+          "romVersions": [
+            "OS4.0.6.0.XPKCNXM"
           ]
         },
         {
