@@ -1346,6 +1346,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "klee",
+    "name": {
+      "zh": "REDMI Turbo 5",
+      "en": "REDMI Turbo 5"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.8.0.XPJCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆正式版",
+      "en": "China Mainland Stable"
+    },
+    "release": "2026-12-01",
+    "aspatch": "2026-11-01",
+    "recovery": "klee-ota_full-OS4.0.8.0.XPJCNXM-user-17.0-60ffea5130.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "spinel",
     "name": {
       "zh": "REDMI Note 15 4G",
@@ -1828,6 +1852,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "klimt",
+    "name": {
+      "zh": "小米 15T Pro",
+      "en": "Xiaomi 15T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.7.0.XOSEUXM",
+    "android": "17.0",
+    "region": "eea",
+    "zone": "2",
+    "branchName": {
+      "zh": "欧洲EEA正式版",
+      "en": "Europe EEA Stable"
+    },
+    "release": "2026-12-03",
+    "aspatch": "2026-11-01",
+    "recovery": "klimt_eea_global-ota_full-OS4.0.7.0.XOSEUXM-user-17.0-fdeced3d39.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "annibale",
     "name": {
       "zh": "REDMI K90",
@@ -2136,6 +2184,30 @@
     "release": "2026-09-07",
     "aspatch": "2026-08-01",
     "recovery": "yingtian-ota_full-OS4.0.7.0.XBMCNXM-user-17.0-ee65571568.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warhol",
+    "name": {
+      "zh": "小米 17T Pro",
+      "en": "Xiaomi 17T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.6.0.XPSCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆正式版",
+      "en": "China Mainland Stable"
+    },
+    "release": "2026-12-03",
+    "aspatch": "2026-11-01",
+    "recovery": "warhol-ota_full-OS4.0.6.0.XPSCNXM-user-17.0-c877296ea5.zip",
     "fastboot": ""
   },
   {
@@ -2763,6 +2835,54 @@
     "aspatch": "2026-08-01",
     "recovery": "lhasa-ota_full-OS4.0.6.0.XPNCNXM-user-17.0-cd2cf6d748.zip",
     "fastboot": "lhasa-images-OS4.0.6.0.XPNCNXM-user-20260818.0000.00-17.0-cn-0713b2db15.tgz"
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "goya",
+    "name": {
+      "zh": "小米 15T",
+      "en": "Xiaomi 15T"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.5.0.XOEEUXM",
+    "android": "17.0",
+    "region": "eea",
+    "zone": "2",
+    "branchName": {
+      "zh": "欧洲EEA正式版",
+      "en": "Europe EEA Stable"
+    },
+    "release": "2026-12-03",
+    "aspatch": "2026-11-01",
+    "recovery": "goya_eea_global-ota_full-OS4.0.5.0.XOEEUXM-user-17.0-27f67ea9b3.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "bixi",
+    "name": {
+      "zh": "小米 MIX Flip 2",
+      "en": "Xiaomi MIX Flip 2"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.5.0.XOHCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆正式版",
+      "en": "China Mainland Stable"
+    },
+    "release": "2026-12-02",
+    "aspatch": "2026-11-01",
+    "recovery": "bixi-ota_full-OS4.0.5.0.XOHCNXM-user-17.0-63d49b57d0.zip",
+    "fastboot": ""
   },
   {
     "os": "OS4",
@@ -3581,6 +3701,30 @@
     "release": "2026-09-07",
     "aspatch": "2026-08-01",
     "recovery": "lhasa-ota_full-OS4.0.5.0.XPNCNXM-user-17.0-464d107c7c.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "pudding",
+    "name": {
+      "zh": "小米 17",
+      "en": "Xiaomi 17"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.4.0.XPCMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-12-01",
+    "aspatch": "2026-11-01",
+    "recovery": "pudding_global-ota_full-OS4.0.4.0.XPCMIXM-user-17.0-2e9b7e616b.zip",
     "fastboot": ""
   },
   {
@@ -5366,6 +5510,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "degas",
+    "name": {
+      "zh": "小米 14T",
+      "en": "Xiaomi 14T"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XNEEUXM",
+    "android": "17.0",
+    "region": "eea",
+    "zone": "2",
+    "branchName": {
+      "zh": "欧洲EEA正式版",
+      "en": "Europe EEA Stable"
+    },
+    "release": "2026-12-01",
+    "aspatch": "2026-11-01",
+    "recovery": "degas_eea_global-ota_full-OS4.0.2.0.XNEEUXM-user-17.0-bdf04f57d5.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "goku",
     "name": {
       "zh": "小米 MIX Fold 4",
@@ -5698,6 +5866,30 @@
     "release": "2026-11-26",
     "aspatch": "2026-11-01",
     "recovery": "songyuan_global-ota_full-OS4.0.2.0.XGNMIXM-user-17.0-052b4597c0.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "zorn",
+    "name": {
+      "zh": "REDMI K80",
+      "en": "REDMI K80"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.2.0.XOKMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-11-26",
+    "aspatch": "2026-11-01",
+    "recovery": "zorn_global-ota_full-OS4.0.2.0.XOKMIXM-user-17.0-37e2e86fdf.zip",
     "fastboot": ""
   },
   {
@@ -6213,6 +6405,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "turner",
+    "name": {
+      "zh": "Redmi K Pad",
+      "en": "Redmi K Pad"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.1.0.XAOCNDM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆演示机系统",
+      "en": "China Mainland MiStore Demo"
+    },
+    "release": "2026-12-02",
+    "aspatch": "2026-10-01",
+    "recovery": "turner_demo-ota_full-OS4.0.1.0.XAOCNDM-user-17.0-47649fda4f.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "chagall",
     "name": {
       "zh": "小米 17T",
@@ -6256,6 +6472,30 @@
     "release": "2026-11-30",
     "aspatch": "2026-10-01",
     "recovery": "nezha_demo-ota_full-OS4.0.1.0.XPACNDM-user-17.0-86146cd3dc.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "uke",
+    "name": {
+      "zh": "小米平板7",
+      "en": "Xiaomi Pad 7"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.1.0.XOZEUXM",
+    "android": "17.0",
+    "region": "eea",
+    "zone": "2",
+    "branchName": {
+      "zh": "欧洲EEA正式版",
+      "en": "Europe EEA Stable"
+    },
+    "release": "2026-11-27",
+    "aspatch": "2026-10-01",
+    "recovery": "uke_eea_global-ota_full-OS4.0.1.0.XOZEUXM-user-17.0-058484b354.zip",
     "fastboot": ""
   },
   {

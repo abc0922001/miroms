@@ -3217,11 +3217,13 @@
     ],
     "code": "NE",
     "android": [
+      "17.0",
       "16.0",
       "15.0",
       "14.0"
     ],
     "supports": [
+      "OS4",
       "OS3",
       "OS2",
       "OS1"
@@ -3250,7 +3252,7 @@
       ]
     },
     "branchCount": 11,
-    "romCount": 171
+    "romCount": 172
   },
   {
     "device": "chenfeng",
@@ -3525,10 +3527,12 @@
     ],
     "code": "OE",
     "android": [
+      "17.0",
       "16.0",
       "15.0"
     ],
     "supports": [
+      "OS4",
       "OS3",
       "OS2"
     ],
@@ -3555,7 +3559,7 @@
       ]
     },
     "branchCount": 10,
-    "romCount": 98
+    "romCount": 99
   },
   {
     "device": "klimt",
@@ -3581,6 +3585,7 @@
       "15.0"
     ],
     "supports": [
+      "OS4",
       "OS3",
       "OS2"
     ],
@@ -3608,7 +3613,7 @@
       ]
     },
     "branchCount": 12,
-    "romCount": 107
+    "romCount": 108
   },
   {
     "device": "pudding",
@@ -3669,7 +3674,7 @@
       ]
     },
     "branchCount": 16,
-    "romCount": 121
+    "romCount": 123
   },
   {
     "device": "pandora",
@@ -3974,7 +3979,7 @@
       ]
     },
     "branchCount": 12,
-    "romCount": 60
+    "romCount": 61
   },
   {
     "device": "hongkong",
@@ -4904,7 +4909,7 @@
       ]
     },
     "branchCount": 3,
-    "romCount": 34
+    "romCount": 35
   },
   {
     "device": "blue",
@@ -5068,7 +5073,7 @@
       ]
     },
     "branchCount": 9,
-    "romCount": 34
+    "romCount": 35
   },
   {
     "device": "cactus",
@@ -6125,7 +6130,7 @@
       ]
     },
     "branchCount": 11,
-    "romCount": 88
+    "romCount": 89
   },
   {
     "device": "dior",
@@ -7102,7 +7107,7 @@
       ]
     },
     "branchCount": 12,
-    "romCount": 178
+    "romCount": 179
   },
   {
     "device": "garnet",
@@ -8106,7 +8111,7 @@
       ]
     },
     "branchCount": 9,
-    "romCount": 57
+    "romCount": 58
   },
   {
     "device": "klein",
@@ -8486,7 +8491,7 @@
       ]
     },
     "branchCount": 13,
-    "romCount": 96
+    "romCount": 98
   },
   {
     "device": "latte",
@@ -9945,7 +9950,7 @@
       ]
     },
     "branchCount": 11,
-    "romCount": 177
+    "romCount": 178
   },
   {
     "device": "moonstone",
@@ -12254,7 +12259,7 @@
       ]
     },
     "branchCount": 5,
-    "romCount": 74
+    "romCount": 75
   },
   {
     "device": "sapphiren",
@@ -12530,7 +12535,7 @@
       ]
     },
     "branchCount": 18,
-    "romCount": 155
+    "romCount": 156
   },
   {
     "device": "sheng",
@@ -13098,7 +13103,7 @@
       ]
     },
     "branchCount": 12,
-    "romCount": 67
+    "romCount": 68
   },
   {
     "device": "steppe",
@@ -13474,7 +13479,7 @@
       ]
     },
     "branchCount": 9,
-    "romCount": 115
+    "romCount": 117
   },
   {
     "device": "tiare",
@@ -13804,7 +13809,7 @@
       ]
     },
     "branchCount": 5,
-    "romCount": 44
+    "romCount": 45
   },
   {
     "device": "ugg",
@@ -13931,7 +13936,7 @@
       ]
     },
     "branchCount": 11,
-    "romCount": 125
+    "romCount": 126
   },
   {
     "device": "vayu",
@@ -15611,7 +15616,7 @@
       ]
     },
     "branchCount": 10,
-    "romCount": 138
+    "romCount": 139
   },
   {
     "device": "warsaw_k100",
