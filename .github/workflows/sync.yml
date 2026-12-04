@@ -29,7 +29,11 @@ jobs:
           target_repo_token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Log sync result
+        env:
+          HAS_NEW_COMMITS: ${{ steps.sync.outputs.has_new_commits }}
         run: |
-          [ "${{ steps.sync.outputs.has_new_commits }}" == "true" ] \
-            && echo "New commits were found to sync." \
-            || echo "There were no new commits."
+          if [ "$HAS_NEW_COMMITS" = "true" ]; then
+            echo "New commits were found to sync."
+          else
+            echo "There were no new commits."
+          fi
