@@ -1,9 +1,82 @@
 {
-  "generatedAt": "2026-12-08T01:33:26.174+08:00",
+  "generatedAt": "2026-12-08T23:09:07.320+08:00",
   "recentDays": 7,
   "since": "2026-12-02",
-  "recentRoms": 55,
+  "recentRoms": 66,
   "recent": [
+    {
+      "device": "hongkong",
+      "name": {
+        "zh": "小米 18 Pro",
+        "en": "Xiaomi 18 Pro"
+      },
+      "brand": [
+        "Xiaomi"
+      ],
+      "version": "OS4.0.7.0.XFRMIXM",
+      "android": "17.0",
+      "release": "2026-12-08",
+      "region": "global",
+      "branchName": {
+        "zh": "国际正式版",
+        "en": "Global Stable"
+      }
+    },
+    {
+      "device": "luming",
+      "name": {
+        "zh": "小米 Civi 5 Pro",
+        "en": "Xiaomi Civi 5 Pro"
+      },
+      "brand": [
+        "Xiaomi"
+      ],
+      "version": "OS4.0.1.0.XOICNDM",
+      "android": "17.0",
+      "release": "2026-12-08",
+      "region": "cn",
+      "branchName": {
+        "zh": "中国大陆演示机系统",
+        "en": "China Mainland MiStore Demo"
+      }
+    },
+    {
+      "device": "pudding",
+      "name": {
+        "zh": "小米 17",
+        "en": "Xiaomi 17"
+      },
+      "brand": [
+        "Xiaomi"
+      ],
+      "version": "OS4.0.8.0.XPCCNXM",
+      "android": "17.0",
+      "release": "2026-12-08",
+      "region": "cn",
+      "branchName": {
+        "zh": "中国大陆正式版",
+        "en": "China Mainland Stable"
+      }
+    },
+    {
+      "device": "leedsa",
+      "name": {
+        "zh": "REDMI 17 / POCO C95 Pro",
+        "en": "REDMI 17 / POCO C95 Pro"
+      },
+      "brand": [
+        "REDMI",
+        "POCO"
+      ],
+      "version": "OS4.0.1.0.XDTTRXM",
+      "android": "17.0",
+      "release": "2026-12-08",
+      "region": "tr",
+      "branchName": {
+        "zh": "土耳其正式版",
+        "en": "Turkey Stable"
+      }
+    },
     {
       "device": "chenfeng",
       "name": {
@@ -190,6 +263,24 @@
       }
     },
     {
+      "device": "steppe",
+      "name": {
+        "zh": "REDMI M100",
+        "en": "REDMI M100"
+      },
+      "brand": [
+        "REDMI"
+      ],
+      "version": "OS4.0.1.0.XAVEUXM",
+      "android": "17.0",
+      "release": "2026-12-07",
+      "region": "eea",
+      "branchName": {
+        "zh": "欧洲EEA正式版",
+        "en": "Europe EEA Stable"
+      }
+    },
+    {
       "device": "vermeer",
       "name": {
         "zh": "Redmi K70 / POCO F6 Pro",
@@ -245,6 +336,42 @@
       }
     },
     {
+      "device": "darwin",
+      "name": {
+        "zh": "POCO X8s",
+        "en": "POCO X8s"
+      },
+      "brand": [
+        "POCO"
+      ],
+      "version": "OS3.0.308.0.WETEUXM",
+      "android": "16.0",
+      "release": "2026-12-05",
+      "region": "eea",
+      "branchName": {
+        "zh": "欧洲EEA正式版",
+        "en": "Europe EEA Stable"
+      }
+    },
+    {
+      "device": "darwin",
+      "name": {
+        "zh": "POCO X8s",
+        "en": "POCO X8s"
+      },
+      "brand": [
+        "POCO"
+      ],
+      "version": "OS3.0.308.0.WETMIXM",
+      "android": "16.0",
+      "release": "2026-12-05",
+      "region": "global",
+      "branchName": {
+        "zh": "国际正式版",
+        "en": "Global Stable"
+      }
+    },
+    {
       "device": "pudding",
       "name": {
         "zh": "小米 17",
@@ -260,6 +387,43 @@
       "branchName": {
         "zh": "印度尼西亚正式版",
         "en": "Indonesia Stable"
+      }
+    },
+    {
+      "device": "rothko",
+      "name": {
+        "zh": "小米 14T Pro / Redmi K70 至尊版",
+        "en": "Xiaomi 14T Pro / Redmi K70 Ultra"
+      },
+      "brand": [
+        "Xiaomi",
+        "Redmi"
+      ],
+      "version": "OS3.0.5.0.WNNJPXM",
+      "android": "16.0",
+      "release": "2026-12-04",
+      "region": "jp",
+      "branchName": {
+        "zh": "日本正式版",
+        "en": "Japan Stable"
+      }
+    },
+    {
+      "device": "obsidian",
+      "name": {
+        "zh": "Redmi Note 14 Pro",
+        "en": "Redmi Note 14 Pro"
+      },
+      "brand": [
+        "Redmi"
+      ],
+      "version": "OS4.0.2.0.XOFMIXM",
+      "android": "17.0",
+      "release": "2026-12-04",
+      "region": "global",
+      "branchName": {
+        "zh": "国际正式版",
+        "en": "Global Stable"
       }
     },
     {
@@ -332,6 +496,24 @@
       "branchName": {
         "zh": "国际 DC 正式版",
         "en": "Global DC Stable"
+      }
+    },
+    {
+      "device": "zorn",
+      "name": {
+        "zh": "REDMI K80",
+        "en": "REDMI K80"
+      },
+      "brand": [
+        "REDMI"
+      ],
+      "version": "OS4.0.2.0.XOKEUXM",
+      "android": "17.0",
+      "release": "2026-12-04",
+      "region": "eea",
+      "branchName": {
+        "zh": "欧洲EEA正式版",
+        "en": "Europe EEA Stable"
       }
     },
     {
@@ -512,6 +694,25 @@
       "branchName": {
         "zh": "中国大陆正式版",
         "en": "China Mainland Stable"
+      }
+    },
+    {
+      "device": "beryl",
+      "name": {
+        "zh": "Redmi Note 14 5G / POCO M7 Pro 5G",
+        "en": "Redmi Note 14 5G / POCO M7 Pro 5G"
+      },
+      "brand": [
+        "Redmi",
+        "POCO"
+      ],
+      "version": "OS4.0.1.0.XOQEUXM",
+      "android": "17.0",
+      "release": "2026-12-03",
+      "region": "eea",
+      "branchName": {
+        "zh": "欧洲EEA正式版",
+        "en": "Europe EEA Stable"
       }
     },
     {
