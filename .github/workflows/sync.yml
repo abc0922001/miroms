@@ -5,8 +5,13 @@ permissions:
 
 on:
   schedule:
-    - cron: "37 2,14 * * *"
+    # UTC 11:35 / 23:35 = 台灣時間 19:35 / 07:35
+    - cron: "35 11,23 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: upstream-sync
+  cancel-in-progress: false
 
 jobs:
   sync_latest_from_upstream:
