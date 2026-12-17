@@ -10,6 +10,222 @@
     "brand": [
       "Xiaomi"
     ],
+    "version": "OS4.0.100.1.XFRCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "hongkong-ota_full-OS4.0.100.1.XFRCNXM-user-17.0-e4f653ebfb.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "lhasa",
+    "name": {
+      "zh": "小米 18 Fold",
+      "en": "Xiaomi 18 Fold"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.100.1.XPNCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "lhasa-ota_full-OS4.0.100.1.XPNCNXM-user-17.0-778848b613.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "madrid",
+    "name": {
+      "zh": "小米 18 Pro Max",
+      "en": "Xiaomi 18 Pro Max"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.100.1.XEOCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "madrid-ota_full-OS4.0.100.1.XEOCNXM-user-17.0-3b22d6196e.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "venice",
+    "name": {
+      "zh": "小米 18",
+      "en": "Xiaomi 18"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.100.1.XEQCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "venice-ota_full-OS4.0.100.1.XEQCNXM-user-17.0-c454092396.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "yingtian",
+    "name": {
+      "zh": "小米平板 9 Pro Max",
+      "en": "Xiaomi Pad 9 Pro Max"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.100.1.XBMCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "yingtian-ota_full-OS4.0.100.1.XBMCNXM-user-17.0-472fce4e35.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "athens",
+    "name": {
+      "zh": "REDMI K100 Pro",
+      "en": "REDMI K100 Pro"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.100.1.XPICNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "athens-ota_full-OS4.0.100.1.XPICNXM-user-17.0-f8bed82def.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "songyuan",
+    "name": {
+      "zh": "REDMI K100 Pro Max",
+      "en": "REDMI K100 Pro Max"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.100.1.XGNCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "songyuan-ota_full-OS4.0.100.1.XGNCNXM-user-17.0-e8e2878a77.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warsaw",
+    "name": {
+      "zh": "REDMI K90 至尊版",
+      "en": "REDMI K90 Ultra"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.100.1.XHPCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "warsaw-ota_full-OS4.0.100.1.XHPCNXM-user-17.0-7ccdd68836.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warsaw_k100",
+    "name": {
+      "zh": "REDMI K100",
+      "en": "REDMI K100"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.100.1.XHPCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "warsaw-ota_full-OS4.0.100.1.XHPCNXM-user-17.0-7ccdd68836.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "hongkong",
+    "name": {
+      "zh": "小米 18 Pro",
+      "en": "Xiaomi 18 Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
     "version": "OS4.0.36.0.XFRCNXM",
     "android": "17.0",
     "region": "cn",
@@ -818,6 +1034,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "lapis",
+    "name": {
+      "zh": "REDMI Note 15 Pro 5G",
+      "en": "REDMI Note 15 Pro 5G"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.12.0.XPPMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "lapis_global-ota_full-OS4.0.12.0.XPPMIXM-user-17.0-d812c19407.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "shuntian",
     "name": {
       "zh": "小米平板9 Pro",
@@ -1270,6 +1510,55 @@
     "aspatch": "2026-08-01",
     "recovery": "yingtian-ota_full-OS4.0.10.0.XBMCNXM-user-17.0-b8fd7d392d.zip",
     "fastboot": "yingtian-images-OS4.0.10.0.XBMCNXM-user-20260905.0000.00-17.0-cn-6e79a1ed86.tgz"
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "brussels",
+    "name": {
+      "zh": "REDMI Note 17 Pro Max",
+      "en": "REDMI Note 17 Pro Max"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.9.0.XDRMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "brussels_global-ota_full-OS4.0.9.0.XDRMIXM-user-17.0-791aa6fda1.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "mist",
+    "name": {
+      "zh": "REDMI Note 17 5G / POCO M8 Power 5G",
+      "en": "REDMI Note 17 5G / POCO M8 Power 5G"
+    },
+    "brand": [
+      "REDMI",
+      "POCO"
+    ],
+    "version": "OS4.0.9.0.XPUMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "mist_global-ota_full-OS4.0.9.0.XPUMIXM-user-17.0-bd03d4f3f2.zip",
+    "fastboot": ""
   },
   {
     "os": "OS4",
@@ -2140,6 +2429,54 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "violin",
+    "name": {
+      "zh": "小米平板 7S Pro 12.5",
+      "en": "Xiaomi Pad 7S Pro 12.5"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.7.0.XOTCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆正式版",
+      "en": "China Mainland Stable"
+    },
+    "release": "2026-12-16",
+    "aspatch": "2026-11-01",
+    "recovery": "violin-ota_full-OS4.0.7.0.XOTCNXM-user-17.0-8957e27cab.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warhol",
+    "name": {
+      "zh": "小米 17T Pro",
+      "en": "Xiaomi 17T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.7.0.XPSMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "warhol_global-ota_full-OS4.0.7.0.XPSMIXM-user-17.0-755d1779f0.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "prague",
     "name": {
       "zh": "REDMI K90 Max",
@@ -2569,6 +2906,30 @@
     "release": "2026-09-07",
     "aspatch": "2026-08-01",
     "recovery": "yingtian-ota_full-OS4.0.7.0.XBMCNXM-user-17.0-ee65571568.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "pudding",
+    "name": {
+      "zh": "小米 17",
+      "en": "Xiaomi 17"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.6.0.XPCMIXM",
+    "android": "17.0",
+    "region": "global",
+    "zone": "2",
+    "branchName": {
+      "zh": "国际正式版",
+      "en": "Global Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "pudding_global-ota_full-OS4.0.6.0.XPCMIXM-user-17.0-b2b5e3d132.zip",
     "fastboot": ""
   },
   {
@@ -5295,6 +5656,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "iolite",
+    "name": {
+      "zh": "REDMI Note 17 Pro 5G",
+      "en": "REDMI Note 17 Pro 5G"
+    },
+    "brand": [
+      "Redmi"
+    ],
+    "version": "OS4.0.3.0.XDQCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆正式版",
+      "en": "China Mainland Stable"
+    },
+    "release": "2026-12-17",
+    "aspatch": "2026-12-01",
+    "recovery": "iolite-ota_full-OS4.0.3.0.XDQCNXM-user-17.0-8847c90314.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "corot",
     "name": {
       "zh": "小米 13T Pro / Redmi K60 至尊版",
@@ -6446,6 +6831,174 @@
     "release": "2026-12-15",
     "aspatch": "2026-11-01",
     "recovery": "nuwa-ota_full-OS4.0.2.0.XMBCNXM-user-17.0-181df98945.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "klimt",
+    "name": {
+      "zh": "小米 15T Pro",
+      "en": "Xiaomi 15T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XOSIDXM",
+    "android": "17.0",
+    "region": "id",
+    "zone": "2",
+    "branchName": {
+      "zh": "印度尼西亚正式版",
+      "en": "Indonesia Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "klimt_id_global-ota_full-OS4.0.2.0.XOSIDXM-user-17.0-622d0ffc44.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "nezha",
+    "name": {
+      "zh": "小米 17 Ultra",
+      "en": "Xiaomi 17 Ultra"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XPARUXM",
+    "android": "17.0",
+    "region": "ru",
+    "zone": "2",
+    "branchName": {
+      "zh": "俄罗斯正式版",
+      "en": "Russia Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "nezha_ru_global-ota_full-OS4.0.2.0.XPARUXM-user-17.0-d8250f16c3.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "nezha",
+    "name": {
+      "zh": "小米 17 Ultra",
+      "en": "Xiaomi 17 Ultra"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XPATRXM",
+    "android": "17.0",
+    "region": "tr",
+    "zone": "2",
+    "branchName": {
+      "zh": "土耳其正式版",
+      "en": "Turkey Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "nezha_tr_global-ota_full-OS4.0.2.0.XPATRXM-user-17.0-f16eecf5e7.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "pudding",
+    "name": {
+      "zh": "小米 17",
+      "en": "Xiaomi 17"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XPCIDXM",
+    "android": "17.0",
+    "region": "id",
+    "zone": "2",
+    "branchName": {
+      "zh": "印度尼西亚正式版",
+      "en": "Indonesia Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "pudding_id_global-ota_full-OS4.0.2.0.XPCIDXM-user-17.0-09f10eb57a.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "pudding",
+    "name": {
+      "zh": "小米 17",
+      "en": "Xiaomi 17"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XPCRUXM",
+    "android": "17.0",
+    "region": "ru",
+    "zone": "2",
+    "branchName": {
+      "zh": "俄罗斯正式版",
+      "en": "Russia Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "pudding_ru_global-ota_full-OS4.0.2.0.XPCRUXM-user-17.0-6bbb8e15f6.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "pudding",
+    "name": {
+      "zh": "小米 17",
+      "en": "Xiaomi 17"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XPCTRXM",
+    "android": "17.0",
+    "region": "tr",
+    "zone": "2",
+    "branchName": {
+      "zh": "土耳其正式版",
+      "en": "Turkey Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "pudding_tr_global-ota_full-OS4.0.2.0.XPCTRXM-user-17.0-8050f7f9b8.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "pudding",
+    "name": {
+      "zh": "小米 17",
+      "en": "Xiaomi 17"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.2.0.XPCTWXM",
+    "android": "17.0",
+    "region": "tw",
+    "zone": "2",
+    "branchName": {
+      "zh": "中国台湾地区正式版",
+      "en": "China Taiwan Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-12-01",
+    "recovery": "pudding_tw_global-ota_full-OS4.0.2.0.XPCTWXM-user-17.0-b946ab99b9.zip",
     "fastboot": ""
   },
   {
@@ -7815,6 +8368,78 @@
     "brand": [
       "Xiaomi"
     ],
+    "version": "OS4.0.1.0.XOCTWXM",
+    "android": "17.0",
+    "region": "tw",
+    "zone": "2",
+    "branchName": {
+      "zh": "中国台湾地区正式版",
+      "en": "China Taiwan Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "dada_tw_global-ota_full-OS4.0.1.0.XOCTWXM-user-17.0-85bfe8fa86.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "klimt",
+    "name": {
+      "zh": "小米 15T Pro",
+      "en": "Xiaomi 15T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.1.0.XOSTWXM",
+    "android": "17.0",
+    "region": "tw",
+    "zone": "2",
+    "branchName": {
+      "zh": "中国台湾地区正式版",
+      "en": "China Taiwan Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "klimt_tw_global-ota_full-OS4.0.1.0.XOSTWXM-user-17.0-b5ff0aae8c.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warhol",
+    "name": {
+      "zh": "小米 17T Pro",
+      "en": "Xiaomi 17T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.1.0.XPSJPXM",
+    "android": "17.0",
+    "region": "jp",
+    "zone": "2",
+    "branchName": {
+      "zh": "日本正式版",
+      "en": "Japan Stable"
+    },
+    "release": "2026-12-14",
+    "aspatch": "2026-11-01",
+    "recovery": "warhol_jp_global-ota_full-OS4.0.1.0.XPSJPXM-user-17.0-639ab39a98.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "dada",
+    "name": {
+      "zh": "小米 15",
+      "en": "Xiaomi 15"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
     "version": "OS4.0.1.0.XOCMIDC",
     "android": "17.0",
     "region": "global",
@@ -8528,6 +9153,30 @@
     "release": "2026-12-02",
     "aspatch": "2026-11-01",
     "recovery": "dada_id_global-ota_full-OS4.0.1.0.XOCIDXM-user-17.0-122e8aab7d.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warhol",
+    "name": {
+      "zh": "小米 17T Pro",
+      "en": "Xiaomi 17T Pro"
+    },
+    "brand": [
+      "Xiaomi"
+    ],
+    "version": "OS4.0.1.0.XPSIDXM",
+    "android": "17.0",
+    "region": "id",
+    "zone": "2",
+    "branchName": {
+      "zh": "印度尼西亚 Demo",
+      "en": "Indonesia MiStore Demo"
+    },
+    "release": "2026-12-02",
+    "aspatch": "2026-11-01",
+    "recovery": "warhol_id_global-ota_full-OS4.0.1.0.XPSIDXM-user-17.0-63c617200b.zip",
     "fastboot": ""
   },
   {
@@ -10918,6 +11567,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "warsaw",
+    "name": {
+      "zh": "REDMI K90 至尊版",
+      "en": "REDMI K90 Ultra"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.15.XHPCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-22",
+    "aspatch": "2026-09-01",
+    "recovery": "warsaw-ota_full-OS4.0.0.15.XHPCNXM-user-17.0-e52600b343.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "xuanyuan",
     "name": {
       "zh": "小米 15 Ultra",
@@ -11057,6 +11730,30 @@
     "release": "2026-09-17",
     "aspatch": "2026-09-01",
     "recovery": "haotian-ota_full-OS4.0.0.14.XOBCNXM-user-17.0-c0b13753d9.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warsaw",
+    "name": {
+      "zh": "REDMI K90 至尊版",
+      "en": "REDMI K90 Ultra"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.14.XHPCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-17",
+    "aspatch": "2026-09-01",
+    "recovery": "warsaw-ota_full-OS4.0.0.14.XHPCNXM-user-17.0-ed9c235456.zip",
     "fastboot": ""
   },
   {
@@ -11374,6 +12071,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "athens",
+    "name": {
+      "zh": "REDMI K100 Pro",
+      "en": "REDMI K100 Pro"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.11.XPICNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-22",
+    "aspatch": "2026-09-01",
+    "recovery": "athens-ota_full-OS4.0.0.11.XPICNXM-user-17.0-d0464c143d.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "violin",
     "name": {
       "zh": "小米平板 7S Pro 12.5",
@@ -11441,6 +12162,30 @@
     "release": "2026-09-22",
     "aspatch": "2026-09-01",
     "recovery": "miro-ota_full-OS4.0.0.10.XOMCNXM-user-17.0-d65e9aefe9.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "songyuan",
+    "name": {
+      "zh": "REDMI K100 Pro Max",
+      "en": "REDMI K100 Pro Max"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.10.XGNCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-22",
+    "aspatch": "2026-09-01",
+    "recovery": "songyuan-ota_full-OS4.0.0.10.XGNCNXM-user-17.0-8a10ab75d5.zip",
     "fastboot": ""
   },
   {
@@ -11638,6 +12383,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "warsaw",
+    "name": {
+      "zh": "REDMI K90 至尊版",
+      "en": "REDMI K90 Ultra"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.9.XHPCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-04",
+    "aspatch": "2026-08-01",
+    "recovery": "warsaw-ota_full-OS4.0.0.9.XHPCNXM-user-17.0-8f43302d1e.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "pudding",
     "name": {
       "zh": "小米 17",
@@ -11686,6 +12455,30 @@
   {
     "os": "OS4",
     "bigver": "HyperOS 4",
+    "device": "athens",
+    "name": {
+      "zh": "REDMI K100 Pro",
+      "en": "REDMI K100 Pro"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.8.XPICNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-17",
+    "aspatch": "2026-09-01",
+    "recovery": "athens-ota_full-OS4.0.0.8.XPICNXM-user-17.0-c38a5ffcf3.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
     "device": "miro",
     "name": {
       "zh": "REDMI K80 Pro",
@@ -11705,6 +12498,30 @@
     "release": "2026-09-17",
     "aspatch": "2026-09-01",
     "recovery": "miro-ota_full-OS4.0.0.8.XOMCNXM-user-17.0-23e7d5c5c4.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "songyuan",
+    "name": {
+      "zh": "REDMI K100 Pro Max",
+      "en": "REDMI K100 Pro Max"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.8.XGNCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-09-17",
+    "aspatch": "2026-09-01",
+    "recovery": "songyuan-ota_full-OS4.0.0.8.XGNCNXM-user-17.0-9f77d48e81.zip",
     "fastboot": ""
   },
   {
@@ -11921,6 +12738,30 @@
     "release": "2026-08-29",
     "aspatch": "2026-08-01",
     "recovery": "dijun-ota_full-OS4.0.0.7.XODCNXM-user-17.0-5a3bccf1b8.zip",
+    "fastboot": ""
+  },
+  {
+    "os": "OS4",
+    "bigver": "HyperOS 4",
+    "device": "warsaw",
+    "name": {
+      "zh": "REDMI K90 至尊版",
+      "en": "REDMI K90 Ultra"
+    },
+    "brand": [
+      "REDMI"
+    ],
+    "version": "OS4.0.0.7.XHPCNXM",
+    "android": "17.0",
+    "region": "cn",
+    "zone": "1",
+    "branchName": {
+      "zh": "中国大陆Beta",
+      "en": "China Beta"
+    },
+    "release": "2026-08-27",
+    "aspatch": "2026-08-01",
+    "recovery": "warsaw-ota_full-OS4.0.0.7.XHPCNXM-user-17.0-9262a50041.zip",
     "fastboot": ""
   },
   {
