@@ -1,12 +1,12 @@
 [
   {
     "os": "OS4",
-    "count": 621,
-    "deviceCount": 89
+    "count": 634,
+    "deviceCount": 91
   },
   {
     "os": "OS3",
-    "count": 3821,
+    "count": 3828,
     "deviceCount": 112
   },
   {
@@ -21,7 +21,7 @@
   },
   {
     "os": "V816",
-    "count": 143,
+    "count": 146,
     "deviceCount": 2
   },
   {
