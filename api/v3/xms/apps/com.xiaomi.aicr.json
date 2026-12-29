@@ -62,24 +62,6 @@
       "recordCount": 34,
       "devices": [
         {
-          "device": "yili",
-          "codename": "yili",
-          "name": {
-            "zh": "Redmi K Pad 2",
-            "en": "Redmi K Pad 2"
-          },
-          "code": "yili",
-          "region": "cn",
-          "zone": 1,
-          "android": "17.0",
-          "pushDate": "2026-11-04",
-          "isLatest": true,
-          "romVersions": [
-            "OS4.0.4.0.XAKCNXM",
-            "OS4.0.3.0.XAKCNXM"
-          ]
-        },
-        {
           "device": "yingtian",
           "codename": "yingtian",
           "name": {
@@ -106,11 +88,29 @@
           "code": "piano",
           "region": "cn",
           "zone": 1,
-          "android": "17.0",
+          "android": "17",
           "pushDate": "2026-11-04",
           "isLatest": true,
           "romVersions": [
             "OS4.0.6.0.XPYCNXM"
+          ]
+        },
+        {
+          "device": "yili",
+          "codename": "yili",
+          "name": {
+            "zh": "Redmi K Pad 2",
+            "en": "Redmi K Pad 2"
+          },
+          "code": "yili",
+          "region": "cn",
+          "zone": 1,
+          "android": "17.0",
+          "pushDate": "2026-11-04",
+          "isLatest": false,
+          "romVersions": [
+            "OS4.0.4.0.XAKCNXM",
+            "OS4.0.3.0.XAKCNXM"
           ]
         },
         {
@@ -496,7 +496,7 @@
           "code": "breeze",
           "region": "cn",
           "zone": 1,
-          "android": "16.0",
+          "android": "16",
           "pushDate": "2026-07-28",
           "isLatest": true,
           "romVersions": [
@@ -514,7 +514,7 @@
           "code": "lake",
           "region": "cn",
           "zone": 1,
-          "android": "16.0",
+          "android": "16",
           "pushDate": "2026-07-28",
           "isLatest": true,
           "romVersions": [
@@ -617,7 +617,7 @@
           "code": "zircon",
           "region": "cn",
           "zone": 1,
-          "android": "16.0",
+          "android": "16",
           "pushDate": "2026-07-28",
           "isLatest": true,
           "romVersions": [
@@ -737,7 +737,7 @@
           "code": "dizi",
           "region": "cn",
           "zone": 1,
-          "android": "16.0",
+          "android": "16",
           "pushDate": "2026-07-28",
           "isLatest": true,
           "romVersions": [
@@ -755,7 +755,7 @@
           "code": "ruan",
           "region": "cn",
           "zone": 1,
-          "android": "16.0",
+          "android": "16",
           "pushDate": "2026-07-28",
           "isLatest": true,
           "romVersions": [
